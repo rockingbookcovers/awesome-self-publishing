@@ -32,6 +32,7 @@ Curated by [Rocking Book Covers](https://www.rockingbookcovers.com), a book cove
 - [ProWritingAid](https://prowritingaid.com) - Grammar and style checker with in-depth reports built for fiction writers.
 - [Grammarly](https://www.grammarly.com) - Grammar, spelling and clarity checker that works in most apps.
 - [Hemingway Editor](https://hemingwayapp.com) - Highlights long sentences, passive voice and hard-to-read passages.
+- [Revise AI](https://www.revise.net/) - AI line editor that shows grammar, clarity, and style suggestions as tracked changes you accept or reject, so the draft keeps the writer's voice.
 - [Reedsy Marketplace](https://reedsy.com) - Marketplace for vetted freelance editors, proofreaders and other publishing professionals.
 - [Editorial Freelancers Association](https://www.the-efa.org) - Directory of professional editors, plus guidance on typical editing rates.
 
