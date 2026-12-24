@@ -26,6 +26,7 @@ Curated by [Rocking Book Covers](https://www.rockingbookcovers.com), a book cove
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Long-form writing app for organizing chapters, research and notes in one project.
 - [Plottr](https://plottr.com) - Visual plotting and series-planning tool with timelines and story templates.
 - [Reedsy Studio](https://reedsy.com/studio) - Free online writing and book-formatting editor.
+- [Bookpressly](https://bookpressly.com/) - AI book maker for picture books, coloring books, puzzle books, journals and novels, with a print interior, cover and EPUB for KDP.
 
 ## Editing and Proofreading
 
