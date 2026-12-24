@@ -89,6 +89,7 @@ Curated by [Rocking Book Covers](https://www.rockingbookcovers.com), a book cove
 
 - [NetGalley](https://www.netgalley.com) - Get advance copies into the hands of reviewers, librarians and booksellers.
 - [Booksprout](https://booksprout.co) - Find and manage advance-review readers.
+- [GetBookReviews](https://getbookreviews.org) - Free platform where authors list a book and offer free copies to readers, who may share honest, voluntary reviews.
 - [Goodreads Author Program](https://www.goodreads.com/author/program) - Claim your author profile and run giveaways on Goodreads.
 
 ## Learning and Communities
